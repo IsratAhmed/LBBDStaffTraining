@@ -9,6 +9,8 @@
 - Safeguarding Adults
 - Safeguarding Awareness - Adults
 - Safeguarding Children
+- Safeguarding Children - Level 1 - 2026_27
+- Safeguarding Children - Level 2 - 2026_27
 - Bullying and Harassment
 - Bullying and Harassment: Effective Interventions
 - Personal Safety (Violence and Aggression)
