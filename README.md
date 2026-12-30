@@ -7,6 +7,7 @@
 - Sexual Orientation
 - Trans and Non-Binary Awareness
 - Safeguarding Adults
+- Safeguarding Awareness - Adults
 - Safeguarding Children
 - Bullying and Harassment
 - Bullying and Harassment: Effective Interventions
